@@ -1,0 +1,15 @@
+{
+  "name": "china-migration-research",
+  "version": "1.0.0",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "build": "node scripts/build.mjs",
+    "verify": "node scripts/verify.mjs",
+    "preview": "python3 -m http.server 4173 --bind 127.0.0.1 --directory docs"
+  },
+  "dependencies": {
+    "linkedom": "0.18.15",
+    "markdown-it": "15.0.3"
+  }
+}
